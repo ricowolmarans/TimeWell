@@ -1,0 +1,5 @@
+<!-- PLACEHOLDER icon. Replace this file (or use Android Studio: New > Image Asset) with your own design. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#22D3EE" android:strokeWidth="5" android:pathData="M54,30 a24,24 0 1,0 0.01,0 z" />
+    <path android:strokeColor="#A78BFA" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M54,54 L54,40 M54,54 L64,60" />
+</vector>
