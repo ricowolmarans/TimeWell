@@ -422,7 +422,7 @@ class CeremonyViewModel @Inject constructor(
             val latest = all.firstOrNull()
             if (latest == null || now < latest.endMs) return@withContext CeremonyUi(loaded = true, available = false)
             val gaps = prefs.gaps(now); val first = prefs.firstDataMs() ?: 0L; val results = gamification.dayResults()
-            fun report(c: Commitment) = Ceremony.build(c, usage.intervals(c.startMs, c.endMs), results, zone, gaps, first)
+            suspend fun report(c: Commitment) = Ceremony.build(c, usage.intervals(c.startMs, c.endMs), results, zone, gaps, first)
             val r = report(latest)
             val ledger = gamification.ledgerFor(latest.id)
             CeremonyUi(
